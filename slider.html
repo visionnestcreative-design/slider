@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Premium Slider</title>
+  <link rel="stylesheet" href="slider.css">
+</head>
+<body>
+
+  <div id="loading">
+    <div class="spinner"></div>
+  </div>
+
+  <div class="slider-wrapper">
+    <div class="slider-header">
+      <span id="count">01</span>
+    </div>
+
+    <div class="slider-container">
+      <div id="slide"></div>
+
+      <button class="btn prev" onclick="prevSlide()">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="btn next" onclick="nextSlide()">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <script src="slider.js"></script>
+
+</body>
+</html>
